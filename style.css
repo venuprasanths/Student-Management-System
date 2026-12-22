@@ -1,0 +1,30 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: grid;
+    place-items: center;
+    background: #eef2ff;
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    width: 280px;
+    padding: 25px;
+    text-align: center;
+    border-radius: 12px;
+    background: white;
+}
+
+input,
+button {
+    width: 100%;
+    margin: 8px 0;
+    padding: 10px;
+}
+
+button {
+    border: none;
+    border-radius: 6px;
+    color: white;
+    background: #2563eb;
+}
